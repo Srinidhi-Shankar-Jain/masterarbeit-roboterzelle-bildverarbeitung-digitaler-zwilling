@@ -1,0 +1,96 @@
+// ============================================================
+// SECTION 1 — GVL_Vision
+// ============================================================
+
+{attribute 'qualified_only'}
+
+VAR_GLOBAL
+
+    // =====================================================
+    // PYTHON -> PLC
+    // =====================================================
+
+    xObjectDetected : BOOL := FALSE;
+    xPoseValid : BOOL := FALSE;
+
+    rPickX : LREAL := 0.0;
+    rPickY : LREAL := 0.0;
+    rPickZ : LREAL := 0.0;
+
+    rPickA : LREAL := 0.0;
+    rPickB : LREAL := 0.0;
+    rPickC : LREAL := 0.0;
+
+
+    // =====================================================
+    // TARGET COLLISION WARNING
+    //
+    // Checks the XYZ target received from Python.
+    // WARNING ONLY.
+    // =====================================================
+
+    xTargetCollision : BOOL := FALSE;
+
+
+    // =====================================================
+    // TARGET COLLISION TEST MODE
+    //
+    // Artificial values used ONLY to test xTargetCollision.
+    // They are NOT used as robot motion targets.
+    // =====================================================
+
+    xCollisionTestEnable : BOOL := FALSE;
+
+    rCollisionTestX : LREAL := 350.0;
+    rCollisionTestY : LREAL := -400.0;
+    rCollisionTestZ : LREAL := 50.0;
+
+
+    // =====================================================
+    // ACTUAL ROBOT TCP - LIVE MCS POSITION
+    // =====================================================
+
+    rActualTCPX : LREAL := 0.0;
+    rActualTCPY : LREAL := 0.0;
+    rActualTCPZ : LREAL := 0.0;
+
+    xActualTCPValid : BOOL := FALSE;
+
+
+    // =====================================================
+    // LIVE COLLISION WARNINGS
+    //
+    // WARNING ONLY.
+    // These variables do NOT stop or inhibit robot motion.
+    // =====================================================
+
+    xCollisionTable : BOOL := FALSE;
+    xCollisionConveyor : BOOL := FALSE;
+    xCollisionRod : BOOL := FALSE;
+
+    xActualCollision : BOOL := FALSE;
+
+
+    // =====================================================
+    // PLC -> PYTHON:
+    // conveyor is stopped and object has settled
+    // =====================================================
+
+    xRequestPoseCapture : BOOL := FALSE;
+
+
+    // =====================================================
+    // PLC -> PYTHON:
+    // robot has moved away; check ROI
+    // =====================================================
+
+    xRequestROICheck : BOOL := FALSE;
+
+
+    // =====================================================
+    // PYTHON -> PLC
+    // =====================================================
+
+    xROIClear : BOOL := FALSE;
+
+END_VAR

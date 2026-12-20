@@ -1,0 +1,8 @@
+VAR_GLOBAL
+    lrA1 : LREAL;
+    lrA2 : LREAL;
+    lrA3 : LREAL;
+    lrA4 : LREAL;
+    lrA5 : LREAL;
+    lrA6 : LREAL;
+END_VAR

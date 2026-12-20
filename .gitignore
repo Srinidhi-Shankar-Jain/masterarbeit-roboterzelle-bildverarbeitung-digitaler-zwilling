@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# CODESYS generated/build artifacts
+*.compileinfo
+*.bootinfo
+*.app
+*.library
+*.archive
+*.bak
+
+# Local/private project files
+Manage.project
+
+# Environment / secrets
+.env
+.env.*
